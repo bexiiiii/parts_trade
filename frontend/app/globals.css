@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --canvas: #f4f6f8;
+  --panel: #ffffff;
+  --ink: #1f2937;
+  --muted: #667085;
+  --line: #d6dee8;
+  --accent: #0b7285;
+  --brand: #f97316;
+  --mint: #2f9e44;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(1000px 520px at 100% 0%, #d8eef2 0%, transparent 65%),
+    radial-gradient(900px 500px at 0% 100%, #ffe7d6 0%, transparent 60%),
+    var(--canvas);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-shell {
+  margin: 0 auto;
+  width: min(1240px, 96vw);
+}
+
+.panel {
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), #ffffff);
+  box-shadow: 0 12px 30px rgba(27, 38, 70, 0.08);
+}
+
+.tile {
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #f8fafc;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.metric-card {
+  border-radius: 18px;
+  border: 1px solid #d7e5ea;
+  background: linear-gradient(180deg, #fcfefe, #eef5f6);
+}
+
+@media (max-width: 640px) {
+  .page-shell {
+    width: min(1240px, 94vw);
+  }
+
+  .panel {
+    border-radius: 20px;
+  }
+}
